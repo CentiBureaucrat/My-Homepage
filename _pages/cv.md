@@ -62,4 +62,6 @@ Teaching
 Service and leadership
 ======
 * Reviewer, LCFM 2025 - Conference on Long Context Foundation Models
+  * Review deadline: December 13, 2025
+  * Up to 2 papers assigned
 * Currently signed in to 43 different slack teams
