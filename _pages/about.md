@@ -20,6 +20,7 @@ I am a researcher specializing in Large Language Models (LLMs), with a focus on 
 
 - **December 2025**: Our paper "Ipsum Lorem is all you need" has been accepted for an **Oral Presentation** at COML 2025 (top ~1% of submissions).
 - **December 2025**: Our paper "Optimizing Large Language Models for Contextual Reasoning in Multi-Task Environments" has been accepted at COAI 2025.
+- **December 2025**: Our workshop paper "Ipsum Lorem is all you need for a workshop" has been accepted at COMLW 2025 - COML Workshop on Large Language Models.
 - **December 2025**: Served as a Reviewer for LCFM 2025 - Conference on Long Context Foundation Models.
 
 ## Publications
